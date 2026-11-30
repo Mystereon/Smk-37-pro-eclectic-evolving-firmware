@@ -1,0 +1,861 @@
+[
+  {
+    "source_name": "Muse___Assassin__MIDIfind.com.mid",
+    "source_sha256": "c9c419f9ec733af08bfcd6eff6fcd1b49fd9c0811249573abc18a8d12aa7a32d",
+    "bank": "MUSE",
+    "song": "ASSASSIN",
+    "ppq": 480,
+    "source_tracks": 4,
+    "source_total_notes": 8658,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 125.0
+      }
+    ],
+    "excerpt_start_bar": 42,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 0,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "ASSASSIN_01_SOURCE_LOCK.mid",
+        "notes": 972,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 6,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 15,
+          "49": 30,
+          "38": 25,
+          "43": 3,
+          "45": 3
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "ASSASSIN_02_MAIN_MOTIF.mid",
+        "notes": 384,
+        "tracks": [
+          1
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "ASSASSIN_03_FM1_CORE.mid",
+        "notes": 896,
+        "tracks": [
+          0,
+          1,
+          2
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 6
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "ASSASSIN_04_DYNAMIC_BUILD.mid",
+        "notes": 972,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 6,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 15,
+          "49": 30,
+          "38": 25,
+          "43": 3,
+          "45": 3
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "ASSASSIN_05_SPARSE_BREAKDOWN.mid",
+        "notes": 296,
+        "tracks": [
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3,
+          "drums": 1
+        },
+        "drum_pitch_counts": {
+          "35": 15,
+          "38": 25
+        }
+      }
+    ],
+    "core_raw_event_bytes": 7168
+  },
+  {
+    "source_name": "Muse___Supermassive_Black_Hole_Guitar_Cover_By_Relaxboi__MIDIfind.com.mid",
+    "source_sha256": "fa8e5472f067473e8751d30ae39c1df179401ad870affe9c0b072336df9a3506",
+    "bank": "MUSE",
+    "song": "SUPERMASSIVE_BLACK_HOLE",
+    "ppq": 480,
+    "source_tracks": 4,
+    "source_total_notes": 2245,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 130.00013000013
+      }
+    ],
+    "excerpt_start_bar": 10,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 0,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "SUPERMASSIVE_BLACK_HOLE_01_SOURCE_LOCK.mid",
+        "notes": 230,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 2,
+        "non_sixteenth_gates": 3,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 16,
+          "41": 16,
+          "39": 16,
+          "38": 16
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "SUPERMASSIVE_BLACK_HOLE_02_MAIN_MOTIF.mid",
+        "notes": 106,
+        "tracks": [
+          0
+        ],
+        "non_sixteenth_onsets": 2,
+        "non_sixteenth_gates": 3,
+        "role_peak_note_overlap": {
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "SUPERMASSIVE_BLACK_HOLE_03_FM1_CORE.mid",
+        "notes": 166,
+        "tracks": [
+          0,
+          1
+        ],
+        "non_sixteenth_onsets": 2,
+        "non_sixteenth_gates": 3,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "SUPERMASSIVE_BLACK_HOLE_04_DYNAMIC_BUILD.mid",
+        "notes": 230,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 2,
+        "non_sixteenth_gates": 3,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 16,
+          "41": 16,
+          "39": 16,
+          "38": 16
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "SUPERMASSIVE_BLACK_HOLE_05_SPARSE_BREAKDOWN.mid",
+        "notes": 108,
+        "tracks": [
+          0,
+          1,
+          3
+        ],
+        "non_sixteenth_onsets": 1,
+        "non_sixteenth_gates": 2,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3,
+          "drums": 1
+        },
+        "drum_pitch_counts": {
+          "35": 16,
+          "38": 16
+        }
+      }
+    ],
+    "core_raw_event_bytes": 1328
+  },
+  {
+    "source_name": "Muse___Supremacy__MIDIfind.com.mid",
+    "source_sha256": "4e1a0c608a8b98692a4e4b9a01949b1add761a0136162247fe0988abe7a8336c",
+    "bank": "MUSE",
+    "song": "SUPREMACY",
+    "ppq": 480,
+    "source_tracks": 5,
+    "source_total_notes": 3529,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 160.0
+      },
+      {
+        "tick": 11520,
+        "bpm": 80.0
+      },
+      {
+        "tick": 34560,
+        "bpm": 79.00006978339498
+      },
+      {
+        "tick": 84480,
+        "bpm": 81.000081000081
+      },
+      {
+        "tick": 99840,
+        "bpm": 78.000078000078
+      },
+      {
+        "tick": 149760,
+        "bpm": 80.0
+      },
+      {
+        "tick": 155640,
+        "bpm": 82.00003553334874
+      }
+    ],
+    "excerpt_start_bar": 88,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 0,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "SUPREMACY_01_SOURCE_LOCK.mid",
+        "notes": 584,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 3,
+        "non_sixteenth_gates": 8,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 5,
+          "drums": 4
+        },
+        "drum_pitch_counts": {
+          "35": 37,
+          "38": 55,
+          "43": 34,
+          "44": 1,
+          "51": 26,
+          "41": 10,
+          "55": 6,
+          "42": 1,
+          "48": 3,
+          "47": 4,
+          "45": 1
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "SUPREMACY_02_MAIN_MOTIF.mid",
+        "notes": 84,
+        "tracks": [
+          0
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "lead": 1
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "SUPREMACY_03_FM1_CORE.mid",
+        "notes": 406,
+        "tracks": [
+          0,
+          1,
+          3
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 0,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 5
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "SUPREMACY_04_DYNAMIC_BUILD.mid",
+        "notes": 584,
+        "tracks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "non_sixteenth_onsets": 3,
+        "non_sixteenth_gates": 8,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 5,
+          "drums": 4
+        },
+        "drum_pitch_counts": {
+          "35": 37,
+          "38": 55,
+          "43": 34,
+          "44": 1,
+          "51": 26,
+          "41": 10,
+          "55": 6,
+          "42": 1,
+          "48": 3,
+          "47": 4,
+          "45": 1
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "SUPREMACY_05_SPARSE_BREAKDOWN.mid",
+        "notes": 180,
+        "tracks": [
+          0,
+          1,
+          2
+        ],
+        "non_sixteenth_onsets": 3,
+        "non_sixteenth_gates": 7,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 1,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 37,
+          "38": 55
+        }
+      }
+    ],
+    "core_raw_event_bytes": 3248
+  },
+  {
+    "source_name": "Muse___Uprising__2___MIDIfind.com.mid",
+    "source_sha256": "1a9a07af85e069d4641577ed644fa4ed42a1b23b6aac96d5665fb20fe3417795",
+    "bank": "MUSE",
+    "song": "UPRISING",
+    "ppq": 480,
+    "source_tracks": 10,
+    "source_total_notes": 7182,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 128.0
+      }
+    ],
+    "excerpt_start_bar": 93,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 0,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "UPRISING_01_SOURCE_LOCK.mid",
+        "notes": 575,
+        "tracks": [
+          0,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "non_sixteenth_onsets": 284,
+        "non_sixteenth_gates": 540,
+        "role_peak_note_overlap": {
+          "bass": 2,
+          "texture": 5,
+          "lead": 3,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 40,
+          "41": 40,
+          "39": 24,
+          "38": 16
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "UPRISING_02_MAIN_MOTIF.mid",
+        "notes": 192,
+        "tracks": [
+          5
+        ],
+        "non_sixteenth_onsets": 96,
+        "non_sixteenth_gates": 192,
+        "role_peak_note_overlap": {
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "UPRISING_03_FM1_CORE.mid",
+        "notes": 320,
+        "tracks": [
+          5,
+          6,
+          7
+        ],
+        "non_sixteenth_onsets": 160,
+        "non_sixteenth_gates": 320,
+        "role_peak_note_overlap": {
+          "bass": 2,
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "UPRISING_04_DYNAMIC_BUILD.mid",
+        "notes": 575,
+        "tracks": [
+          0,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "non_sixteenth_onsets": 284,
+        "non_sixteenth_gates": 540,
+        "role_peak_note_overlap": {
+          "bass": 2,
+          "texture": 5,
+          "lead": 3,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "35": 40,
+          "41": 40,
+          "39": 24,
+          "38": 16
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "UPRISING_05_SPARSE_BREAKDOWN.mid",
+        "notes": 216,
+        "tracks": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "non_sixteenth_onsets": 24,
+        "non_sixteenth_gates": 216,
+        "role_peak_note_overlap": {
+          "bass": 2,
+          "lead": 3,
+          "drums": 1
+        },
+        "drum_pitch_counts": {
+          "35": 40,
+          "38": 16
+        }
+      }
+    ],
+    "core_raw_event_bytes": 2560
+  },
+  {
+    "source_name": "The_Cure_-_Close_to_Me.mid",
+    "source_sha256": "1a2ab99aa985ae0feb7f747b81683342c106d2d4f3f759213a9f7bdfa913b618",
+    "bank": "CURE",
+    "song": "CLOSE_TO_ME",
+    "ppq": 120,
+    "source_tracks": 17,
+    "source_total_notes": 4189,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 187.99996240000752
+      }
+    ],
+    "excerpt_start_bar": 99,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 6,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "CLOSE_TO_ME_01_SOURCE_LOCK.mid",
+        "notes": 281,
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 251,
+        "role_peak_note_overlap": {
+          "pad": 3,
+          "bass": 1,
+          "texture": 1,
+          "lead": 6,
+          "drums": 4
+        },
+        "drum_pitch_counts": {
+          "44": 16,
+          "35": 16,
+          "36": 16,
+          "38": 17,
+          "39": 20
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "CLOSE_TO_ME_02_MAIN_MOTIF.mid",
+        "notes": 27,
+        "tracks": [
+          2
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 15,
+        "role_peak_note_overlap": {
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "CLOSE_TO_ME_03_FM1_CORE.mid",
+        "notes": 59,
+        "tracks": [
+          1,
+          2
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 47,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "CLOSE_TO_ME_04_DYNAMIC_BUILD.mid",
+        "notes": 281,
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 251,
+        "role_peak_note_overlap": {
+          "pad": 3,
+          "bass": 1,
+          "texture": 1,
+          "lead": 6,
+          "drums": 4
+        },
+        "drum_pitch_counts": {
+          "44": 16,
+          "35": 16,
+          "36": 16,
+          "38": 17,
+          "39": 20
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "CLOSE_TO_ME_05_SPARSE_BREAKDOWN.mid",
+        "notes": 87,
+        "tracks": [
+          1,
+          2,
+          11,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 75,
+        "role_peak_note_overlap": {
+          "bass": 1,
+          "lead": 3,
+          "drums": 3
+        },
+        "drum_pitch_counts": {
+          "35": 16,
+          "36": 16,
+          "38": 17
+        }
+      }
+    ],
+    "core_raw_event_bytes": 472
+  },
+  {
+    "source_name": "The_Cure_-_Friday_I_m_In_Love.mid",
+    "source_sha256": "68feabc32b7686761ec85d72044e08eeac91a99c49937181e2c206b16c317180",
+    "bank": "CURE",
+    "song": "FRIDAY_IM_IN_LOVE",
+    "ppq": 384,
+    "source_tracks": 14,
+    "source_total_notes": 6410,
+    "source_unmatched_note_events": 0,
+    "source_tempos": [
+      {
+        "tick": 0,
+        "bpm": 135.000135000135
+      }
+    ],
+    "excerpt_start_bar": 49,
+    "excerpt_bars": 8,
+    "notes_clipped_at_boundaries": 25,
+    "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+    "variants": [
+      {
+        "id": "01_SOURCE_LOCK",
+        "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+        "file": "FRIDAY_IM_IN_LOVE_01_SOURCE_LOCK.mid",
+        "notes": 572,
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 561,
+        "role_peak_note_overlap": {
+          "pad": 14,
+          "bass": 6,
+          "lead": 6,
+          "drums": 5
+        },
+        "drum_pitch_counts": {
+          "36": 24,
+          "44": 16,
+          "38": 32,
+          "59": 24,
+          "70": 16
+        }
+      },
+      {
+        "id": "02_MAIN_MOTIF",
+        "description": "Selected original main-motif track only; no new notes or pitch changes.",
+        "file": "FRIDAY_IM_IN_LOVE_02_MAIN_MOTIF.mid",
+        "notes": 53,
+        "tracks": [
+          1
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 52,
+        "role_peak_note_overlap": {
+          "lead": 2
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "03_FM1_CORE",
+        "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+        "file": "FRIDAY_IM_IN_LOVE_03_FM1_CORE.mid",
+        "notes": 95,
+        "tracks": [
+          1,
+          4
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 93,
+        "role_peak_note_overlap": {
+          "bass": 3,
+          "lead": 2
+        },
+        "drum_pitch_counts": {}
+      },
+      {
+        "id": "04_DYNAMIC_BUILD",
+        "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+        "file": "FRIDAY_IM_IN_LOVE_04_DYNAMIC_BUILD.mid",
+        "notes": 572,
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 561,
+        "role_peak_note_overlap": {
+          "pad": 14,
+          "bass": 6,
+          "lead": 6,
+          "drums": 5
+        },
+        "drum_pitch_counts": {
+          "36": 24,
+          "44": 16,
+          "38": 32,
+          "59": 24,
+          "70": 16
+        }
+      },
+      {
+        "id": "05_SPARSE_BREAKDOWN",
+        "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+        "file": "FRIDAY_IM_IN_LOVE_05_SPARSE_BREAKDOWN.mid",
+        "notes": 135,
+        "tracks": [
+          1,
+          4,
+          5,
+          12
+        ],
+        "non_sixteenth_onsets": 0,
+        "non_sixteenth_gates": 132,
+        "role_peak_note_overlap": {
+          "bass": 4,
+          "lead": 1,
+          "drums": 2
+        },
+        "drum_pitch_counts": {
+          "36": 24,
+          "38": 32
+        }
+      }
+    ],
+    "core_raw_event_bytes": 760
+  }
+]

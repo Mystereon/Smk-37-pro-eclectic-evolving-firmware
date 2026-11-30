@@ -1,0 +1,7143 @@
+{
+  "source_name": "The_Cure_-_Close_to_Me.mid",
+  "source_sha256": "1a2ab99aa985ae0feb7f747b81683342c106d2d4f3f759213a9f7bdfa913b618",
+  "bank": "CURE",
+  "song": "CLOSE_TO_ME",
+  "ppq": 120,
+  "source_tracks": 17,
+  "source_total_notes": 4189,
+  "source_unmatched_note_events": 0,
+  "source_tempos": [
+    {
+      "tick": 0,
+      "bpm": 187.99996240000752
+    }
+  ],
+  "source_metadata": [
+    {
+      "track": 0,
+      "tick": 0,
+      "message": "MetaMessage('sequencer_specific', data=(0, 0, 65), time=0)"
+    },
+    {
+      "track": 0,
+      "tick": 0,
+      "message": "MetaMessage('time_signature', numerator=4, denominator=4, clocks_per_click=24, notated_32nd_notes_per_beat=8, time=0)"
+    },
+    {
+      "track": 0,
+      "tick": 0,
+      "message": "MetaMessage('key_signature', key='C', time=0)"
+    },
+    {
+      "track": 0,
+      "tick": 0,
+      "message": "MetaMessage('set_tempo', tempo=319149, time=0)"
+    },
+    {
+      "track": 1,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 1,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Bass', time=0)"
+    },
+    {
+      "track": 2,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 2,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Synth 1', time=0)"
+    },
+    {
+      "track": 3,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 3,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Steel Drums', time=0)"
+    },
+    {
+      "track": 4,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 4,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Claps', time=0)"
+    },
+    {
+      "track": 5,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 5,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Vocals 1', time=0)"
+    },
+    {
+      "track": 6,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 6,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Vocals 2', time=0)"
+    },
+    {
+      "track": 7,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 7,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Synth 2', time=0)"
+    },
+    {
+      "track": 8,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 8,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Brass Section', time=0)"
+    },
+    {
+      "track": 9,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 9,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Trumpet', time=0)"
+    },
+    {
+      "track": 10,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 10,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Sax', time=0)"
+    },
+    {
+      "track": 11,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 11,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Snare', time=0)"
+    },
+    {
+      "track": 12,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 12,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Bass Drum', time=0)"
+    },
+    {
+      "track": 13,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 13,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='Door', time=0)"
+    },
+    {
+      "track": 14,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 14,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='The Cure', time=0)"
+    },
+    {
+      "track": 15,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 15,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='\"Close to Me\"', time=0)"
+    },
+    {
+      "track": 16,
+      "tick": 0,
+      "message": "MetaMessage('midi_port', port=0, time=0)"
+    },
+    {
+      "track": 16,
+      "tick": 0,
+      "message": "MetaMessage('track_name', name='trans. bcd', time=0)"
+    }
+  ],
+  "track_info": [
+    {
+      "source_track": 0,
+      "labels": [],
+      "programs": [],
+      "proposed_role": "texture"
+    },
+    {
+      "source_track": 1,
+      "labels": [
+        "Bass"
+      ],
+      "programs": [
+        {
+          "channel": 0,
+          "zero_based_gm_program": 33
+        }
+      ],
+      "proposed_role": "bass"
+    },
+    {
+      "source_track": 2,
+      "labels": [
+        "Synth 1"
+      ],
+      "programs": [
+        {
+          "channel": 1,
+          "zero_based_gm_program": 83
+        }
+      ],
+      "proposed_role": "lead"
+    },
+    {
+      "source_track": 3,
+      "labels": [
+        "Steel Drums"
+      ],
+      "programs": [
+        {
+          "channel": 2,
+          "zero_based_gm_program": 11
+        }
+      ],
+      "proposed_role": "texture"
+    },
+    {
+      "source_track": 4,
+      "labels": [
+        "Claps"
+      ],
+      "programs": [],
+      "proposed_role": "drums"
+    },
+    {
+      "source_track": 5,
+      "labels": [
+        "Vocals 1"
+      ],
+      "programs": [
+        {
+          "channel": 3,
+          "zero_based_gm_program": 17
+        }
+      ],
+      "proposed_role": "lead"
+    },
+    {
+      "source_track": 6,
+      "labels": [
+        "Vocals 2"
+      ],
+      "programs": [
+        {
+          "channel": 4,
+          "zero_based_gm_program": 53
+        }
+      ],
+      "proposed_role": "lead"
+    },
+    {
+      "source_track": 7,
+      "labels": [
+        "Synth 2"
+      ],
+      "programs": [
+        {
+          "channel": 5,
+          "zero_based_gm_program": 94
+        }
+      ],
+      "proposed_role": "pad"
+    },
+    {
+      "source_track": 8,
+      "labels": [
+        "Brass Section"
+      ],
+      "programs": [
+        {
+          "channel": 6,
+          "zero_based_gm_program": 61
+        }
+      ],
+      "proposed_role": "pad"
+    },
+    {
+      "source_track": 9,
+      "labels": [
+        "Trumpet"
+      ],
+      "programs": [
+        {
+          "channel": 7,
+          "zero_based_gm_program": 56
+        }
+      ],
+      "proposed_role": "lead"
+    },
+    {
+      "source_track": 10,
+      "labels": [
+        "Sax"
+      ],
+      "programs": [
+        {
+          "channel": 8,
+          "zero_based_gm_program": 65
+        }
+      ],
+      "proposed_role": "lead"
+    },
+    {
+      "source_track": 11,
+      "labels": [
+        "Snare"
+      ],
+      "programs": [],
+      "proposed_role": "drums"
+    },
+    {
+      "source_track": 12,
+      "labels": [
+        "Bass Drum"
+      ],
+      "programs": [],
+      "proposed_role": "drums"
+    },
+    {
+      "source_track": 13,
+      "labels": [
+        "Door"
+      ],
+      "programs": [
+        {
+          "channel": 12,
+          "zero_based_gm_program": 104
+        }
+      ],
+      "proposed_role": "texture"
+    },
+    {
+      "source_track": 14,
+      "labels": [
+        "The Cure"
+      ],
+      "programs": [],
+      "proposed_role": "texture"
+    },
+    {
+      "source_track": 15,
+      "labels": [
+        "\"Close to Me\""
+      ],
+      "programs": [],
+      "proposed_role": "texture"
+    },
+    {
+      "source_track": 16,
+      "labels": [
+        "trans. bcd"
+      ],
+      "programs": [],
+      "proposed_role": "texture"
+    }
+  ],
+  "excerpt_start_bar": 99,
+  "excerpt_bars": 8,
+  "notes_clipped_at_boundaries": 6,
+  "status": "MIDI/event prototypes; NOT current PERF-1 importer ABI, firmware or proven realtime playback.",
+  "variants": [
+    {
+      "id": "01_SOURCE_LOCK",
+      "description": "Exact excerpt note pitches, onsets, attack velocities and gates; crossing notes clipped at passage boundaries.",
+      "file": "CLOSE_TO_ME_01_SOURCE_LOCK.mid",
+      "notes": 281,
+      "tracks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "non_sixteenth_onsets": 0,
+      "non_sixteenth_gates": 251,
+      "role_peak_note_overlap": {
+        "pad": 3,
+        "bass": 1,
+        "texture": 1,
+        "lead": 6,
+        "drums": 4
+      },
+      "drum_pitch_counts": {
+        "44": 16,
+        "35": 16,
+        "36": 16,
+        "38": 17,
+        "39": 20
+      },
+      "events": [
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 80,
+          "note": 59,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 94,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 180,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 180,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 180,
+          "length": 55,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 66,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 80,
+          "note": 75,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 94,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 120,
+          "note": 75,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 300,
+          "length": 20,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 360,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 360,
+          "length": 200,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 90,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 78,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 75,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 75,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 66,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 480,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 600,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 600,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 64,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 720,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 63,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 900,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 80,
+          "note": 59,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 94,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1140,
+          "length": 55,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 64,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 80,
+          "note": 75,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 94,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1200,
+          "length": 120,
+          "note": 75,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 81,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 81,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1260,
+          "length": 20,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 80,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 80,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1320,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1320,
+          "length": 200,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 90,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 71,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "note": 78,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "note": 78,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1500,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1560,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1560,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 70,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1680,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 66,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1860,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 68,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 90,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 68,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 68,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 68,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 68,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 87,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 68,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2100,
+          "length": 40,
+          "note": 68,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2100,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2100,
+          "length": 60,
+          "note": 68,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 71,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 90,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 120,
+          "note": 71,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2220,
+          "length": 20,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2280,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2280,
+          "length": 200,
+          "note": 68,
+          "velocity": 89,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 87,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 68,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 75,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2340,
+          "length": 40,
+          "note": 83,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2340,
+          "length": 40,
+          "note": 83,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 70,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2400,
+          "length": 120,
+          "note": 87,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2400,
+          "length": 120,
+          "note": 82,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2400,
+          "length": 40,
+          "note": 82,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 40,
+          "note": 82,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 85,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 85,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2520,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2520,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 66,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 120,
+          "note": 85,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2580,
+          "length": 120,
+          "note": 78,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 78,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 78,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2640,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 82,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 106,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 105,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 115,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2880,
+          "length": 20,
+          "note": 85,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2880,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2910,
+          "length": 20,
+          "note": 85,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2940,
+          "length": 20,
+          "note": 85,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2970,
+          "length": 20,
+          "note": 85,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3000,
+          "length": 30,
+          "note": 83,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3030,
+          "length": 30,
+          "note": 82,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3060,
+          "length": 30,
+          "note": 81,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3090,
+          "length": 20,
+          "note": 80,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3120,
+          "length": 30,
+          "note": 80,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3150,
+          "length": 30,
+          "note": 79,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3180,
+          "length": 40,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3180,
+          "length": 20,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3180,
+          "length": 30,
+          "note": 78,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3180,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3210,
+          "length": 20,
+          "note": 77,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3240,
+          "length": 80,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3240,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3240,
+          "length": 30,
+          "note": 73,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3240,
+          "length": 40,
+          "note": 38,
+          "velocity": 117,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3270,
+          "length": 30,
+          "note": 72,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3300,
+          "length": 40,
+          "note": 71,
+          "velocity": 125,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3300,
+          "length": 40,
+          "note": 38,
+          "velocity": 117,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 66,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3420,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3480,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3480,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 64,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 68,
+          "velocity": 103,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 36,
+          "velocity": 106,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3600,
+          "length": 80,
+          "note": 71,
+          "velocity": 98,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3600,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 63,
+          "velocity": 100,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 68,
+          "velocity": 98,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 38,
+          "velocity": 112,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3780,
+          "length": 40,
+          "note": 95,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        }
+      ]
+    },
+    {
+      "id": "02_MAIN_MOTIF",
+      "description": "Selected original main-motif track only; no new notes or pitch changes.",
+      "file": "CLOSE_TO_ME_02_MAIN_MOTIF.mid",
+      "notes": 27,
+      "tracks": [
+        2
+      ],
+      "non_sixteenth_onsets": 0,
+      "non_sixteenth_gates": 15,
+      "role_peak_note_overlap": {
+        "lead": 3
+      },
+      "drum_pitch_counts": {},
+      "events": [
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 66,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 64,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        }
+      ]
+    },
+    {
+      "id": "03_FM1_CORE",
+      "description": "Selected original core tracks only. Omitted layers documented; no polyphony reduction or timbre equivalence claimed.",
+      "file": "CLOSE_TO_ME_03_FM1_CORE.mid",
+      "notes": 59,
+      "tracks": [
+        1,
+        2
+      ],
+      "non_sixteenth_onsets": 0,
+      "non_sixteenth_gates": 47,
+      "role_peak_note_overlap": {
+        "bass": 1,
+        "lead": 3
+      },
+      "drum_pitch_counts": {},
+      "events": [
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 66,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 64,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3180,
+          "length": 40,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3240,
+          "length": 80,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        }
+      ]
+    },
+    {
+      "id": "04_DYNAMIC_BUILD",
+      "description": "Original pitches/gates/timing; attack velocities ramp from quieter to stronger across the source passage.",
+      "file": "CLOSE_TO_ME_04_DYNAMIC_BUILD.mid",
+      "notes": 281,
+      "tracks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "non_sixteenth_onsets": 0,
+      "non_sixteenth_gates": 251,
+      "role_peak_note_overlap": {
+        "pad": 3,
+        "bass": 1,
+        "texture": 1,
+        "lead": 6,
+        "drums": 4
+      },
+      "drum_pitch_counts": {
+        "44": 16,
+        "35": 16,
+        "36": 16,
+        "38": 17,
+        "39": 20
+      },
+      "events": [
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 54,
+          "velocity": 60,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 59,
+          "velocity": 60,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 63,
+          "velocity": 60,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 80,
+          "note": 59,
+          "velocity": 65,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 71,
+          "velocity": 58,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 94,
+          "velocity": 51,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 71,
+          "velocity": 69,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 0,
+          "length": 40,
+          "note": 44,
+          "velocity": 56,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 70,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 71,
+          "velocity": 59,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 95,
+          "velocity": 51,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 71,
+          "velocity": 70,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 70,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 36,
+          "velocity": 70,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 35,
+          "velocity": 71,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 71,
+          "velocity": 60,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 92,
+          "velocity": 52,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 120,
+          "length": 40,
+          "note": 71,
+          "velocity": 71,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 38,
+          "velocity": 75,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 180,
+          "length": 40,
+          "note": 71,
+          "velocity": 60,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 180,
+          "length": 40,
+          "note": 95,
+          "velocity": 53,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 180,
+          "length": 55,
+          "note": 71,
+          "velocity": 72,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 39,
+          "velocity": 73,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 58,
+          "velocity": 64,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 61,
+          "velocity": 64,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 160,
+          "note": 66,
+          "velocity": 64,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 80,
+          "note": 75,
+          "velocity": 61,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 94,
+          "velocity": 54,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 120,
+          "note": 75,
+          "velocity": 73,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 35,
+          "velocity": 73,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 36,
+          "velocity": 73,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 39,
+          "velocity": 74,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 300,
+          "length": 20,
+          "note": 39,
+          "velocity": 48,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 95,
+          "velocity": 54,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 300,
+          "length": 40,
+          "note": 44,
+          "velocity": 60,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 39,
+          "velocity": 75,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 360,
+          "length": 40,
+          "note": 39,
+          "velocity": 54,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 360,
+          "length": 200,
+          "note": 71,
+          "velocity": 63,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 90,
+          "velocity": 55,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 71,
+          "velocity": 75,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 78,
+          "velocity": 75,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 75,
+          "velocity": 74,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 75,
+          "velocity": 81,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 38,
+          "velocity": 79,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 77,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 54,
+          "velocity": 67,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 59,
+          "velocity": 67,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 63,
+          "velocity": 67,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 66,
+          "velocity": 72,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 480,
+          "length": 40,
+          "note": 83,
+          "velocity": 76,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 40,
+          "note": 83,
+          "velocity": 83,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 77,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 36,
+          "velocity": 77,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 83,
+          "velocity": 77,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 83,
+          "velocity": 84,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 540,
+          "length": 40,
+          "note": 44,
+          "velocity": 63,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 600,
+          "length": 40,
+          "note": 39,
+          "velocity": 57,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 600,
+          "length": 80,
+          "note": 38,
+          "velocity": 83,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 64,
+          "velocity": 75,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 39,
+          "velocity": 57,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 720,
+          "length": 40,
+          "note": 44,
+          "velocity": 66,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 35,
+          "velocity": 83,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 63,
+          "velocity": 78,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 39,
+          "velocity": 59,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 38,
+          "velocity": 88,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 900,
+          "length": 40,
+          "note": 95,
+          "velocity": 62,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 80,
+          "note": 59,
+          "velocity": 80,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 71,
+          "velocity": 71,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 94,
+          "velocity": 62,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 71,
+          "velocity": 85,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 960,
+          "length": 40,
+          "note": 44,
+          "velocity": 69,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 86,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 71,
+          "velocity": 72,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 95,
+          "velocity": 63,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 71,
+          "velocity": 86,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 83,
+          "velocity": 85,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 83,
+          "velocity": 93,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 36,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 35,
+          "velocity": 87,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 71,
+          "velocity": 73,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 92,
+          "velocity": 64,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1080,
+          "length": 40,
+          "note": 71,
+          "velocity": 87,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 38,
+          "velocity": 92,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 71,
+          "velocity": 74,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 95,
+          "velocity": 65,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1140,
+          "length": 55,
+          "note": 71,
+          "velocity": 88,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 83,
+          "velocity": 87,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1140,
+          "length": 40,
+          "note": 83,
+          "velocity": 95,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 37,
+          "velocity": 89,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 56,
+          "velocity": 78,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 61,
+          "velocity": 78,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 160,
+          "note": 64,
+          "velocity": 78,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 80,
+          "note": 75,
+          "velocity": 75,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 94,
+          "velocity": 65,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1200,
+          "length": 120,
+          "note": 75,
+          "velocity": 89,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 81,
+          "velocity": 88,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 81,
+          "velocity": 96,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 35,
+          "velocity": 89,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 36,
+          "velocity": 89,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 37,
+          "velocity": 90,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1260,
+          "length": 20,
+          "note": 39,
+          "velocity": 58,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 95,
+          "velocity": 66,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 80,
+          "velocity": 89,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 80,
+          "velocity": 97,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1260,
+          "length": 40,
+          "note": 44,
+          "velocity": 73,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 37,
+          "velocity": 91,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1320,
+          "length": 40,
+          "note": 39,
+          "velocity": 65,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1320,
+          "length": 200,
+          "note": 71,
+          "velocity": 76,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 90,
+          "velocity": 67,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 71,
+          "velocity": 91,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 91,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 90,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 78,
+          "velocity": 98,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 38,
+          "velocity": 96,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 32,
+          "velocity": 93,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 56,
+          "velocity": 81,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 59,
+          "velocity": 81,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 63,
+          "velocity": 81,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 71,
+          "velocity": 88,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "note": 78,
+          "velocity": 92,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "note": 78,
+          "velocity": 101,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 35,
+          "velocity": 93,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 36,
+          "velocity": 93,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1500,
+          "length": 40,
+          "note": 44,
+          "velocity": 76,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1560,
+          "length": 40,
+          "note": 39,
+          "velocity": 68,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1560,
+          "length": 80,
+          "note": 38,
+          "velocity": 100,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 32,
+          "velocity": 96,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 70,
+          "velocity": 90,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 35,
+          "velocity": 96,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 36,
+          "velocity": 96,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1680,
+          "length": 40,
+          "note": 44,
+          "velocity": 78,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 32,
+          "velocity": 99,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 66,
+          "velocity": 93,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 39,
+          "velocity": 71,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 38,
+          "velocity": 104,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1860,
+          "length": 40,
+          "note": 92,
+          "velocity": 73,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 68,
+          "velocity": 85,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 90,
+          "velocity": 74,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 68,
+          "velocity": 101,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 83,
+          "velocity": 100,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 83,
+          "velocity": 109,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1920,
+          "length": 40,
+          "note": 44,
+          "velocity": 82,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 32,
+          "velocity": 102,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 68,
+          "velocity": 85,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 92,
+          "velocity": 75,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 68,
+          "velocity": 102,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 83,
+          "velocity": 101,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 83,
+          "velocity": 110,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 35,
+          "velocity": 102,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 36,
+          "velocity": 102,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 32,
+          "velocity": 103,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 68,
+          "velocity": 86,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 87,
+          "velocity": 76,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2040,
+          "length": 40,
+          "note": 68,
+          "velocity": 103,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 83,
+          "velocity": 102,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 83,
+          "velocity": 111,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 38,
+          "velocity": 108,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2100,
+          "length": 40,
+          "note": 68,
+          "velocity": 87,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2100,
+          "length": 40,
+          "note": 92,
+          "velocity": 76,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2100,
+          "length": 60,
+          "note": 68,
+          "velocity": 104,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 34,
+          "velocity": 105,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 71,
+          "velocity": 88,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 90,
+          "velocity": 77,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 120,
+          "note": 71,
+          "velocity": 105,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 83,
+          "velocity": 104,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 80,
+          "note": 83,
+          "velocity": 114,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 35,
+          "velocity": 105,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 36,
+          "velocity": 105,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2220,
+          "length": 20,
+          "note": 39,
+          "velocity": 69,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 92,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2220,
+          "length": 40,
+          "note": 44,
+          "velocity": 86,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 34,
+          "velocity": 107,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2280,
+          "length": 40,
+          "note": 39,
+          "velocity": 76,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2280,
+          "length": 200,
+          "note": 68,
+          "velocity": 90,
+          "channel": 4,
+          "track": 6,
+          "role": "lead"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 87,
+          "velocity": 78,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 68,
+          "velocity": 107,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 75,
+          "velocity": 107,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 38,
+          "velocity": 113,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2340,
+          "length": 40,
+          "note": 83,
+          "velocity": 107,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2340,
+          "length": 40,
+          "note": 83,
+          "velocity": 117,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 30,
+          "velocity": 109,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 54,
+          "velocity": 95,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 58,
+          "velocity": 95,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 61,
+          "velocity": 95,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 70,
+          "velocity": 102,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2400,
+          "length": 120,
+          "note": 87,
+          "velocity": 80,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2400,
+          "length": 120,
+          "note": 82,
+          "velocity": 109,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2400,
+          "length": 40,
+          "note": 82,
+          "velocity": 108,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 40,
+          "note": 82,
+          "velocity": 118,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 35,
+          "velocity": 109,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 36,
+          "velocity": 109,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 85,
+          "velocity": 109,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 85,
+          "velocity": 119,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2460,
+          "length": 40,
+          "note": 44,
+          "velocity": 89,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2520,
+          "length": 40,
+          "note": 39,
+          "velocity": 79,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2520,
+          "length": 80,
+          "note": 38,
+          "velocity": 117,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 30,
+          "velocity": 112,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 54,
+          "velocity": 98,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 58,
+          "velocity": 98,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 61,
+          "velocity": 98,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 66,
+          "velocity": 105,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 39,
+          "velocity": 80,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 120,
+          "note": 85,
+          "velocity": 82,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2580,
+          "length": 120,
+          "note": 78,
+          "velocity": 112,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 78,
+          "velocity": 111,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 78,
+          "velocity": 121,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 35,
+          "velocity": 112,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 36,
+          "velocity": 112,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2640,
+          "length": 40,
+          "note": 44,
+          "velocity": 91,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 30,
+          "velocity": 115,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 54,
+          "velocity": 101,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 58,
+          "velocity": 101,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 101,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 61,
+          "velocity": 108,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 39,
+          "velocity": 82,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 82,
+          "velocity": 84,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 115,
+          "channel": 6,
+          "track": 8,
+          "role": "pad"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 114,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 73,
+          "velocity": 124,
+          "channel": 8,
+          "track": 10,
+          "role": "lead"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 38,
+          "velocity": 121,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2880,
+          "length": 20,
+          "note": 85,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2880,
+          "length": 40,
+          "note": 44,
+          "velocity": 95,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2910,
+          "length": 20,
+          "note": 85,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 30,
+          "velocity": 118,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2940,
+          "length": 20,
+          "note": 85,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 35,
+          "velocity": 118,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 36,
+          "velocity": 118,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2970,
+          "length": 20,
+          "note": 85,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 30,
+          "velocity": 119,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3000,
+          "length": 30,
+          "note": 83,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 38,
+          "velocity": 125,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3030,
+          "length": 30,
+          "note": 82,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3060,
+          "length": 30,
+          "note": 81,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3090,
+          "length": 20,
+          "note": 80,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 28,
+          "velocity": 121,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3120,
+          "length": 30,
+          "note": 80,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 35,
+          "velocity": 121,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 36,
+          "velocity": 121,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3150,
+          "length": 30,
+          "note": 79,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3180,
+          "length": 40,
+          "note": 28,
+          "velocity": 122,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3180,
+          "length": 20,
+          "note": 39,
+          "velocity": 79,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3180,
+          "length": 30,
+          "note": 78,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3180,
+          "length": 40,
+          "note": 44,
+          "velocity": 99,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3210,
+          "length": 20,
+          "note": 77,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3240,
+          "length": 80,
+          "note": 28,
+          "velocity": 123,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3240,
+          "length": 40,
+          "note": 39,
+          "velocity": 88,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3240,
+          "length": 30,
+          "note": 73,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3240,
+          "length": 40,
+          "note": 38,
+          "velocity": 127,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3270,
+          "length": 30,
+          "note": 72,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3300,
+          "length": 40,
+          "note": 71,
+          "velocity": 127,
+          "channel": 7,
+          "track": 9,
+          "role": "lead"
+        },
+        {
+          "tick": 3300,
+          "length": 40,
+          "note": 38,
+          "velocity": 127,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 125,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 54,
+          "velocity": 109,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 59,
+          "velocity": 109,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 63,
+          "velocity": 109,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 66,
+          "velocity": 118,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 125,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 36,
+          "velocity": 125,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3420,
+          "length": 40,
+          "note": 44,
+          "velocity": 102,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3480,
+          "length": 40,
+          "note": 39,
+          "velocity": 91,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3480,
+          "length": 80,
+          "note": 38,
+          "velocity": 127,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 127,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 64,
+          "velocity": 120,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 39,
+          "velocity": 91,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 68,
+          "velocity": 124,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 127,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 36,
+          "velocity": 127,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3600,
+          "length": 80,
+          "note": 71,
+          "velocity": 119,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3600,
+          "length": 40,
+          "note": 44,
+          "velocity": 104,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 35,
+          "velocity": 127,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 63,
+          "velocity": 123,
+          "channel": 2,
+          "track": 3,
+          "role": "texture"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 39,
+          "velocity": 94,
+          "channel": 9,
+          "track": 4,
+          "role": "drums"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 68,
+          "velocity": 121,
+          "channel": 3,
+          "track": 5,
+          "role": "lead"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 38,
+          "velocity": 127,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3780,
+          "length": 40,
+          "note": 95,
+          "velocity": 97,
+          "channel": 5,
+          "track": 7,
+          "role": "pad"
+        }
+      ]
+    },
+    {
+      "id": "05_SPARSE_BREAKDOWN",
+      "description": "Main motif/bass reduced by whole onset groups; kick/snare retained where supplied, other drum ornaments removed.",
+      "file": "CLOSE_TO_ME_05_SPARSE_BREAKDOWN.mid",
+      "notes": 87,
+      "tracks": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "non_sixteenth_onsets": 0,
+      "non_sixteenth_gates": 75,
+      "role_peak_note_overlap": {
+        "bass": 1,
+        "lead": 3,
+        "drums": 3
+      },
+      "drum_pitch_counts": {
+        "35": 16,
+        "36": 16,
+        "38": 17
+      },
+      "events": [
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 0,
+          "length": 150,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 60,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 120,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 240,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 39,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 360,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 630,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 480,
+          "length": 80,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 600,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 660,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 840,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1020,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1080,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1200,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 37,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1320,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 56,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 960,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1440,
+          "length": 80,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1560,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1620,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1800,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 32,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 1980,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2040,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2160,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 34,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2280,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2400,
+          "length": 80,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2520,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 58,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 61,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2580,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2760,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 30,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 2940,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3000,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3120,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3240,
+          "length": 80,
+          "note": 28,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3240,
+          "length": 40,
+          "note": 38,
+          "velocity": 88,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3300,
+          "length": 40,
+          "note": 38,
+          "velocity": 88,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 54,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 59,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "note": 63,
+          "velocity": 93,
+          "channel": 1,
+          "track": 2,
+          "role": "lead"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3360,
+          "length": 80,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3480,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 106,
+          "channel": 0,
+          "track": 1,
+          "role": "bass"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 35,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3540,
+          "length": 40,
+          "note": 36,
+          "velocity": 80,
+          "channel": 9,
+          "track": 12,
+          "role": "drums"
+        },
+        {
+          "tick": 3720,
+          "length": 80,
+          "note": 38,
+          "velocity": 84,
+          "channel": 9,
+          "track": 11,
+          "role": "drums"
+        }
+      ]
+    }
+  ]
+}
